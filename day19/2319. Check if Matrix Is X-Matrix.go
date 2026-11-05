@@ -1,0 +1,15 @@
+func checkXMatrix(grid [][]int) bool {
+	n := len(grid)
+	for i := 0; i < len(grid); i++ {
+		for j := 0; j < len(grid[0]); j++ {
+			if i == j || i+j == n-1 {
+				if grid[i][j] == 0 {
+					return false
+				}
+			} else if grid[i][j] != 0 {
+				return false
+			}
+		}
+	}
+	return true
+}
